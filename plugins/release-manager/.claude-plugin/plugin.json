@@ -1,0 +1,10 @@
+{
+    "name": "release-manager",
+    "version": "1.0.0",
+    "description": "Release manager plugin to make releases in the web monorepo easier",
+    "author": {
+      "name": "Andy Pande",
+      "email": "andy.pande@tastytrade.com"
+    },
+    "commands": ["./commands/*.md"]
+  }

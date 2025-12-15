@@ -1,0 +1,18 @@
+{
+    "name": "tasty-claude-plugins",
+    "owner": {
+      "name": "Andy Pande",
+      "email": "andy.pande@tastytrade.com"
+    },
+    "metadata": {
+      "version": "1.0.0",
+      "description": "Plugins to accelerate developer workflows at Tastytrade"
+    },
+    "plugins": [
+      {
+        "name": "release-manager",
+        "source": "./plugins/release-manager",
+        "description": "Release manager plugin to make releases in the web monorepo easier"
+      }
+    ]
+  }
