@@ -6,5 +6,15 @@
       "name": "Andy Pande",
       "email": "andy.pande@tastytrade.com"
     },
-    "commands": ["./commands/*.md"]
+    "commands": ["./commands/*.md"],
+    "mcpServers": {
+      "atlassian": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "mcp-remote@0.1.13",
+            "https://mcp.atlassian.com/v1/sse"
+        ]
+      }
+    }
   }
