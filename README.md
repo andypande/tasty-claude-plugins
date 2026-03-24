@@ -10,6 +10,7 @@ This repository serves as a centralized hub for Claude plugins that can be utili
 
 | Plugin | Description |
 |--------|-------------|
+| **[browser-debug](./plugins/browser-debug)** | Automated browser debugging — login, navigate, capture screenshots, collect console errors, detect network failures, and generate a markdown report |
 | **[release-manager](./plugins/release-manager)** | Simplifies release management for the web monorepo — automates ticket extraction, release summary generation, and more |
 
 ## Getting Started
